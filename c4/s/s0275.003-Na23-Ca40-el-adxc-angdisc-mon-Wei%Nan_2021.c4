@@ -1,0 +1,63 @@
+#ENTRY      S0275
+#AUTHOR1    Wei Nan+
+#YEAR       2021
+#INSTITUTE  (3CPRAEP)
+#TITLE      First proof-of-principle experiment with the
+#+          post-accelerated isotope separator on-line beam at
+#+          BRIF: measurement of the angular distribution of
+#+          23Na + 40Ca elastic scattering
+#AUTHOR(S)  Wei Nan, Bing Guo, Cheng-Jian Lin, Lei Yang, Dong-Xi Wang, 
+#+          Yang-Ping Shen, Bing Tang, Bao-Qun Cui, Tao Ge, Yin-Long Lyu, 
+#+          Hui-Ming Jia, Yun-Ju Li, Chen Chen, Li-Hua Chen, Qi-Wen Fan, 
+#+          Xin-Yue Li, Gang Lian, Jian-Cheng Liu, Tian-Peng Luo, Nan-Ru Ma, 
+#+          Rui-Gang Ma, Xie Ma, Ying-Jun Ma, Wei-Ke Nan, Dan-Yang Pang, 
+#+          You-Bao Wang, Pei-Wei Wen, Feng Yang, Yong-Jin Yao, Sheng Zeng, 
+#+          Hao Zhang, Fu-Peng Zhong, Shan-Hao Zhong, Zhi-Hong Li, Tian-Jue Zhang, 
+#+          Wei-Ping Liu, Brif Collaboration
+#REF-CODE   (J,CNST,32,53,2021)
+#REFERENCE  Nucl.Sci.Tech. 32 (2021) 53 (doi:10.1007/s41365-021-00889-9)
+#DATASETS   0
+#
+#DATASET    S0275003 
+#DATE       20251023
+#REACTION   20-CA-40(11-NA-23,EL)20-CA-40,,DA,,RTH
+#PROJ       11023
+#TARG       20040
+#MF         4
+#MT         2
+#PRODUCT    20-CA-40
+#C4BEGIN    [11023 20040   4   2 C]
+#DATA       0
+# Prj Targ M MF MT PXC  Energy  dEnergy  Data      dData   Cos/LO   dCos/LO   ELV/HL  dELV/HL I78 Refer (YY)              EntrySubP
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o
+11023 20040   4   2 CC 8.3900+7          154.2159 2.195983 0.975955                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          93.80910 1.450894 0.969612                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          61.86444 0.952508 0.962550                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          43.30446 0.654322 0.954766                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          31.07155 0.486805 0.946277                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          22.19735 0.356355 0.937087                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          16.25095 0.287740 0.927210                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          13.08484 0.247235 0.916649                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          10.03547 0.204991 0.905428                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          7.148453 0.165735 0.893544                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          5.740986 0.139672 0.881015                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          4.416197 0.115315 0.867852                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          3.899528 0.104554 0.854078                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          3.487623 0.085509 0.839696                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          3.167325 0.093600 0.824729                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          2.768702 0.067103 0.809191                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          2.474326 0.072061 0.793088                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          1.967392 0.071146 0.776443                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          1.617827 0.060499 0.759271                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          1.249701 0.039293 0.741601                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          0.900379 0.030533 0.723437                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          0.626606 0.041060 0.704795                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          0.475912 0.035935 0.685717                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          0.337129 0.030421 0.666194                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          0.245152 0.021289 0.646257                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          0.156278 0.014766 0.625923                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          0.110154 0.011060 0.605211                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          0.072719 6.9323-3 0.584151                              Wei Nan+             (21)S0275  3 
+11023 20040   4   2 CC 8.3900+7          0.058146 6.0463-3 0.562747                              Wei Nan+             (21)S0275  3 
+#/DATA      29
+#/DATASET

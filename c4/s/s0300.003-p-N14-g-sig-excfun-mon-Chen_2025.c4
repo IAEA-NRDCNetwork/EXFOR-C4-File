@@ -1,0 +1,47 @@
+#ENTRY      S0300
+#AUTHOR1    X.Chen+
+#YEAR       2025
+#INSTITUTE  (3CPRBNU)
+#TITLE      Enhanced S-Factor for the 14N(p,g)15O Reaction and
+#+          Its Impact on the Solar Composition Problem
+#AUTHOR(S)  X.Chen, J.Su, Y.P.Shen, L.Y.Zhang, J.J.He, S.Z.Chen, S.Wang, 
+#+          Z.L.Shen, S.Lin, L.Y.Song, H.Zhang, L.H.Wang, X.Z.Jiang, 
+#+          L.Wang, Y.T.Huang, Z.W.Qin, F.C.Liu, Y.D.Sheng, Y.J.Chen, 
+#+          Y.L.Lu, X.Y.Li, J.Y.Dong, Y.C.Jiang, Y.Q.Zhang, Y.Zhang, 
+#+          J.W.Tian, D.Xiao, Y.Zhang, Z.M.Li, X.C.Han, J.J.Wei, H.Li, 
+#+          Z.An, W.P.Lin, B.Liao, H.N.Liu, F.S.Zhang, M.L.Qiu, C.Xu, 
+#+          S.L.Jin, F.Lu, J.F.Chen, W.Nan, Y.B.Wang, Z.H.Li, B.Guo, 
+#+          Y.Q.Gu, W.P.Liu
+#REF-CODE   (J,PRL,135,232701,2025)
+#REFERENCE  Phys.Rev.Lett. 135 (2025) 232701 (doi:10.1103/q756-hzmt)
+#DATASETS   0
+#
+#DATASET    S0300003 
+#DATE       20260630
+#REACTION   7-N-14(P,G)8-O-15,,SIG
+#PROJ       1001
+#TARG       7014
+#MF         3
+#MT         102
+#PRODUCT    8-O-15
+#C4BEGIN    [ 1001  7014   3 102  ]
+#DATA       0
+# Prj Targ M MF MT PXC  Energy  dEnergy  Data      dData   Cos/LO   dCos/LO   ELV/HL  dELV/HL I78 Refer (YY)              EntrySubP
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o
+ 1001  7014   3 102    98800.00 500.0000 7.545-12 3.724-13                                       X.Chen+              (25)S0300  3 
+ 1001  7014   3 102    112100.0 400.0000 2.890-11 8.471-13                                       X.Chen+              (25)S0300  3 
+ 1001  7014   3 102    121300.0 400.0000 5.656-11 1.430-12                                       X.Chen+              (25)S0300  3 
+ 1001  7014   3 102    130500.0 400.0000 1.080-10 2.301-12                                       X.Chen+              (25)S0300  3 
+ 1001  7014   3 102    142200.0 400.0000 2.210-10 4.292-12                                       X.Chen+              (25)S0300  3 
+ 1001  7014   3 102    153000.0 400.0000 3.909-10 5.285-12                                       X.Chen+              (25)S0300  3 
+ 1001  7014   3 102    162300.0 400.0000 6.459-10 7.090-12                                       X.Chen+              (25)S0300  3 
+ 1001  7014   3 102    172600.0 400.0000 1.1650-9 1.944-11                                       X.Chen+              (25)S0300  3 
+ 1001  7014   3 102    180800.0 400.0000 1.6640-9 1.764-11                                       X.Chen+              (25)S0300  3 
+ 1001  7014   3 102    190600.0 400.0000 2.5400-9 3.253-11                                       X.Chen+              (25)S0300  3 
+ 1001  7014   3 102    199500.0 400.0000 4.0980-9 4.566-11                                       X.Chen+              (25)S0300  3 
+ 1001  7014   3 102    209400.0 400.0000 6.3920-9 6.904-11                                       X.Chen+              (25)S0300  3 
+ 1001  7014   3 102    218300.0 500.0000 1.1340-8 1.041-10                                       X.Chen+              (25)S0300  3 
+ 1001  7014   3 102    228300.0 500.0000 2.1560-8 1.552-10                                       X.Chen+              (25)S0300  3 
+ 1001  7014   3 102    237400.0 500.0000 4.9870-8 3.011-10                                       X.Chen+              (25)S0300  3 
+#/DATA      15
+#/DATASET
