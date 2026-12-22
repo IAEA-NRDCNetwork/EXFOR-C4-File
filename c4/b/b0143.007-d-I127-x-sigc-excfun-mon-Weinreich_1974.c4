@@ -1,0 +1,31 @@
+#ENTRY      B0143
+#AUTHOR1    R.Weinreich+
+#YEAR       1974
+#INSTITUTE  (2GERJUL)
+#TITLE      Production of 123I via the 127I(d,6N)123Xe(beta+,EC)
+#+          123I process
+#AUTHOR(S)  R.Weinreich, O.Schult, G.Stoecklin
+#REF-CODE   (J,ARI,25,535,1974)
+#REFERENCE  Appl.Radiat.Isot. 25 (1974) 535 (doi:10.1016/0020-708X(74)90080-5)
+#DATASETS   0
+#
+#DATASET    B0143007 
+#DATE       20261003
+#REACTION   53-I-127(D,X)53-I-120,CUM,SIG
+#PROJ       1002
+#TARG       53127
+#MF         3
+#MT         459
+#PRODUCT    53-I-120
+#C4BEGIN    [ 1002 53127   3 459  ]
+#DATA       0
+# Prj Targ M MF MT PXC  Energy  dEnergy  Data      dData   Cos/LO   dCos/LO   ELV/HL  dELV/HL I78 Refer (YY)              EntrySubP
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o
+ 1002 53127   3 459    8.1600+7          4.9000-4                    53120.9                     R.Weinreich+         (74)B0143  7 
+ 1002 53127   3 459    8.2800+7          1.4000-3                    53120.9                     R.Weinreich+         (74)B0143  7 
+ 1002 53127   3 459    8.3600+7          2.3000-3                    53120.9                     R.Weinreich+         (74)B0143  7 
+ 1002 53127   3 459    8.4800+7          4.7000-3                    53120.9                     R.Weinreich+         (74)B0143  7 
+ 1002 53127   3 459    8.6700+7          9.4000-3                    53120.9                     R.Weinreich+         (74)B0143  7 
+ 1002 53127   3 459    8.9300+7          0.017000                    53120.9                     R.Weinreich+         (74)B0143  7 
+#/DATA      6
+#/DATASET
